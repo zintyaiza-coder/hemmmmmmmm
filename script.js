@@ -7,9 +7,9 @@
 const FRIENDS_DATA = {
   mboto: {
     name: "Dindaaaa",
-    welcomeSub: "Sinyal Zamrud Terdeteksi",
-    welcomeLine: "Ruang kosmik bernuansa hijau segar dengan percikan cahaya biru ini sudah disiapkan khusus buat kamu.",
-    fairySpeech: "Hai Dindaaaa! Aku titipan cahaya dari semesta sebelah—katanya ada yang mau ngasih ini biar hari kamu makin segar dan senyum-senyum sendiri.",
+    welcomeSub: "Sinyal Panggilan dari Jinta",
+    welcomeLine: "Ruang ini sudah aku siapkan khusus buat kamu.",
+    fairySpeech: "Hai Dindaaaa! Aku titipkan cahaya dari semesta sebelah—katanya ada yang mau ngasih ini biar hari kamu makin cerah dan semangat.",
     palette: {
       primary: "#34d399",
       secondary: "#38bdf8",
@@ -52,7 +52,7 @@ const FRIENDS_DATA = {
         ]
       },
       {
-        tag: "Bab III • Harapan Kosmik",
+        tag: "Bab III • Harapan Untukmu",
         heading: "Untuk Hari-Harimu ke Depan",
         paragraphs: [
           "Semoga di balik semua candaan dan kesibukan kamu, semesta selalu kasih ruang yang teduh buat kamu istirahat dan ngerasa cukup.",
@@ -64,9 +64,9 @@ const FRIENDS_DATA = {
 
   dongko: {
     name: "Naiiii",
-    welcomeSub: "Sinyal Bintang Biru Terdeteksi",
-    welcomeLine: "Langit malam sapphire yang tenang dan jernih ini disimpan khusus untuk menyambut kehadiranmu.",
-    fairySpeech: "Halo Naiiii... Cahaya biru di langit ini sudah menunggumu sejak tadi. Ini persembahan kecil yang teduh, khusus untukmu.",
+    welcomeSub: "Sinyal Dari Jinta Terdeteksi",
+    welcomeLine: "Langit malam yang tenang dan sunyi ini dibuat khusus untuk menyambut kehadiranmu.",
+    fairySpeech: "Halo Naiiii... warna biru di langit ini sudah menunggumu sejak tadi. Ini persembahan kecil dari aku, khusus untukmu.",
     palette: {
       primary: "#38bdf8",
       secondary: "#818cf8",
@@ -121,7 +121,7 @@ const FRIENDS_DATA = {
 
   sumber: {
     name: "Ellll",
-    welcomeSub: "Sinyal Nebula Teal Terdeteksi",
+    welcomeSub: "Sinyal Dari Jinta Terdeteksi",
     welcomeLine: "Perpaduan cahaya biru laut dan hijau toska yang luas ini dirangkai khusus buat menemani langkahmu.",
     fairySpeech: "Hai Ellll! Peri cahaya datang membawa perpaduan biru dan hijau dari ujung nebula—hangat, ceria, sekaligus tenang buat kamu!",
     palette: {
@@ -145,7 +145,7 @@ const FRIENDS_DATA = {
       { title: "Mawar Lagoon", whisper: "Perpaduan ceria dan tenang—persis seperti warna favoritmu." },
       { title: "Peony Aqua", whisper: "Biar hari-harimu selalu punya alasan buat senyum kecil sekaligus merasa damai." },
       { title: "Lily Toska", whisper: "Terima kasih sudah jadi teman yang asyik diajak bercanda sekaligus bisa diandalkan." },
-      { title: "Lotus Samudra", whisper: "Luas, adem, dan selalu punya cara unik buat bikin suasana jadi hidup." },
+      { title: "Lotus Samudra", whisper: "Luas, nyaman, dan selalu punya cara unik buat bikin suasana jadi hidup." },
       { title: "Kuncup Nebula", whisper: "Semoga semua mimpi baikmu berlayar mulus tanpa badai berarti." }
     ],
     letterChapters: [
