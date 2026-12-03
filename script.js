@@ -14,21 +14,18 @@ const FRIENDS_DATA = {
       primary: "#34d399",
       secondary: "#38bdf8",
       light: "#a7f3d0",
-      glow: "rgba(52, 211, 153, 0.36)",
-      mistTint: [10, 38, 32],
-      wrapLight: "#214e43",
-      wrapMid: "#12322d",
-      wrapDark: "#081a18",
-      leafLight: "#6ee7b7",
-      leafDark: "#065f46",
-      flowerALight: "#ecfdf5",
-      flowerAMid: "#34d399",
-      flowerADeep: "#047857",
-      flowerBLight: "#e0f2fe",
-      flowerBMid: "#38bdf8",
-      flowerBDeep: "#0369a1",
-      flowerCLight: "#fef9c3",
-      flowerCDeep: "#10b981"
+      glow: "rgba(52, 211, 153, 0.42)",
+      nebulaA: "rgba(16, 185, 129, 0.24)",
+      nebulaB: "rgba(56, 189, 248, 0.18)",
+      mistTint: [10, 42, 34],
+      wrapBack: ["#1c5243", "#10332b", "#071a16"],
+      wrapFL: ["#276b58", "#071a16"],
+      wrapFR: ["#154236", "#071a16"],
+      ribbon: ["#38bdf8", "#a7f3d0", "#34d399"],
+      leaf: ["#6ee7b7", "#047857"],
+      flowerA: ["#ffffff", "#a7f3d0", "#22c55e", "#047857"],
+      flowerB: ["#ffffff", "#bae6fd", "#38bdf8", "#0369a1"],
+      flowerC: ["#fffbeb", "#fef08a", "#10b981", "#047857"]
     },
     flowers: [
       { title: "Mawar Zamrud", whisper: "Biar energi heboh dan ketawa receh kamu selalu nular ke sekitar." },
@@ -74,21 +71,18 @@ const FRIENDS_DATA = {
       primary: "#38bdf8",
       secondary: "#818cf8",
       light: "#bae6fd",
-      glow: "rgba(56, 189, 248, 0.36)",
-      mistTint: [10, 24, 52],
-      wrapLight: "#1e3a5f",
-      wrapMid: "#132644",
-      wrapDark: "#081226",
-      leafLight: "#7dd3fc",
-      leafDark: "#1e3a8a",
-      flowerALight: "#f0f9ff",
-      flowerAMid: "#38bdf8",
-      flowerADeep: "#0369a1",
-      flowerBLight: "#eef2ff",
-      flowerBMid: "#818cf8",
-      flowerBDeep: "#3730a3",
-      flowerCLight: "#e0f2fe",
-      flowerCDeep: "#0284c7"
+      glow: "rgba(56, 189, 248, 0.42)",
+      nebulaA: "rgba(37, 99, 235, 0.25)",
+      nebulaB: "rgba(129, 140, 248, 0.2)",
+      mistTint: [10, 26, 56],
+      wrapBack: ["#1d4073", "#102547", "#071226"],
+      wrapFL: ["#275496", "#071226"],
+      wrapFR: ["#142e59", "#071226"],
+      ribbon: ["#818cf8", "#bae6fd", "#38bdf8"],
+      leaf: ["#7dd3fc", "#1d4ed8"],
+      flowerA: ["#ffffff", "#bae6fd", "#38bdf8", "#0369a1"],
+      flowerB: ["#ffffff", "#c7d2fe", "#6366f1", "#3730a3"],
+      flowerC: ["#f0f9ff", "#e0f2fe", "#0ea5e9", "#075985"]
     },
     flowers: [
       { title: "Mawar Sapphire", whisper: "Untuk keteduhan yang selalu kamu bawa setiap kali obrolan mulai dalam." },
@@ -134,21 +128,18 @@ const FRIENDS_DATA = {
       primary: "#2dd4bf",
       secondary: "#38bdf8",
       light: "#99f6e4",
-      glow: "rgba(45, 212, 191, 0.38)",
-      mistTint: [9, 34, 44],
-      wrapLight: "#1b4954",
-      wrapMid: "#10313b",
-      wrapDark: "#071820",
-      leafLight: "#5eead4",
-      leafDark: "#115e59",
-      flowerALight: "#f0fdfa",
-      flowerAMid: "#2dd4bf",
-      flowerADeep: "#0f766e",
-      flowerBLight: "#e0f2fe",
-      flowerBMid: "#38bdf8",
-      flowerBDeep: "#0369a1",
-      flowerCLight: "#ecfdf5",
-      flowerCDeep: "#0d9488"
+      glow: "rgba(45, 212, 191, 0.44)",
+      nebulaA: "rgba(20, 184, 166, 0.24)",
+      nebulaB: "rgba(14, 165, 233, 0.24)",
+      mistTint: [9, 36, 48],
+      wrapBack: ["#1b5261", "#0f333e", "#071820"],
+      wrapFL: ["#236c7f", "#071820"],
+      wrapFR: ["#12414f", "#071820"],
+      ribbon: ["#38bdf8", "#99f6e4", "#2dd4bf"],
+      leaf: ["#5eead4", "#0f766e"],
+      flowerA: ["#ffffff", "#99f6e4", "#14b8a6", "#0f766e"],
+      flowerB: ["#ffffff", "#bae6fd", "#38bdf8", "#0369a1"],
+      flowerC: ["#f0fdfa", "#a7f3d0", "#2dd4bf", "#0284c7"]
     },
     flowers: [
       { title: "Mawar Lagoon", whisper: "Perpaduan ceria dan tenang—persis seperti warna favoritmu." },
@@ -215,7 +206,6 @@ function triggerEndingMusicOnce() {
       if (vol >= 0.75) clearInterval(fadeTimer);
     }, 120);
   }).catch(() => {
-    // Jika browser menahan autoplay, pengguna bisa klik tombol audio di pojok
     audioToggleBtn.classList.add("muted");
     audioIcon.textContent = "▶";
     audioLabel.textContent = "Putar Musik";
@@ -240,7 +230,7 @@ audioToggleBtn.addEventListener("click", () => {
 });
 
 /* ==========================================================================
-   1. MESIN LATAR KOSMIK INTERAKTIF (PARALLAX + NEBULA + BINTANG JATUH)
+   1. MESIN LATAR KOSMIK INTERAKTIF (NEBULA + PARALLAX + BINTANG JATUH)
    ========================================================================== */
 const cosmosCanvas = document.getElementById("cosmos-canvas");
 const cosmosCtx = cosmosCanvas.getContext("2d");
@@ -251,6 +241,7 @@ let pointer = { x: 0, y: 0, targetX: 0, targetY: 0 };
 let stars = [];
 let shootingStars = [];
 let keystrokeSparks = [];
+let nebulaAngle = 0;
 
 function resizeCosmos() {
   cw = cosmosCanvas.width = window.innerWidth;
@@ -259,13 +250,13 @@ function resizeCosmos() {
 }
 
 function initStars() {
-  const count = Math.min(220, Math.floor((cw * ch) / 6800));
+  const count = Math.min(240, Math.floor((cw * ch) / 6200));
   stars = Array.from({ length: count }, () => ({
     x: Math.random() * cw,
     y: Math.random() * ch,
-    r: Math.random() * 1.7 + 0.35,
-    depth: Math.random() * 0.85 + 0.15,
-    twinkleSpeed: Math.random() * 0.025 + 0.008,
+    r: Math.random() * 1.85 + 0.4,
+    depth: Math.random() * 0.9 + 0.15,
+    twinkleSpeed: Math.random() * 0.03 + 0.01,
     phase: Math.random() * Math.PI * 2
   }));
 }
@@ -274,9 +265,9 @@ function spawnShootingStar() {
   shootingStars.push({
     x: Math.random() * cw * 0.85,
     y: Math.random() * ch * 0.35,
-    vx: 7 + Math.random() * 5,
-    vy: 3.5 + Math.random() * 2.5,
-    len: 70 + Math.random() * 60,
+    vx: 7.5 + Math.random() * 5,
+    vy: 3.8 + Math.random() * 2.5,
+    len: 75 + Math.random() * 65,
     life: 1
   });
 }
@@ -289,9 +280,9 @@ function spawnKeystrokeSpark() {
   keystrokeSparks.push({
     x: cx + Math.cos(angle) * radius,
     y: cy + Math.sin(angle) * radius,
-    vx: Math.cos(angle) * (1.2 + Math.random() * 1.8),
-    vy: Math.sin(angle) * (1.2 + Math.random() * 1.8),
-    r: 1.8 + Math.random() * 2,
+    vx: Math.cos(angle) * (1.3 + Math.random() * 1.8),
+    vy: Math.sin(angle) * (1.3 + Math.random() * 1.8),
+    r: 2 + Math.random() * 2.2,
     life: 1
   });
 }
@@ -301,32 +292,52 @@ function renderCosmos() {
 
   pointer.x += (pointer.targetX - pointer.x) * 0.05;
   pointer.y += (pointer.targetY - pointer.y) * 0.05;
+  nebulaAngle += 0.0022;
 
-  const primaryColor = currentFriend ? currentFriend.palette.primary : "#34d399";
-  const lightColor = currentFriend ? currentFriend.palette.light : "#bae6fd";
+  const primaryColor = currentFriend ? currentFriend.palette.primary : "#2dd4bf";
+  const lightColor = currentFriend ? currentFriend.palette.light : "#99f6e4";
+  const nebA = currentFriend ? currentFriend.palette.nebulaA : "rgba(20, 184, 166, 0.2)";
+  const nebB = currentFriend ? currentFriend.palette.nebulaB : "rgba(56, 189, 248, 0.18)";
+
+  // Awan nebula bergerak di kanvas agar terasa hidup sejak awal
+  const nx1 = cw * 0.28 + Math.cos(nebulaAngle) * 45 + pointer.x * 20;
+  const ny1 = ch * 0.32 + Math.sin(nebulaAngle) * 35 + pointer.y * 20;
+  const g1 = cosmosCtx.createRadialGradient(nx1, ny1, 20, nx1, ny1, Math.max(cw, ch) * 0.45);
+  g1.addColorStop(0, nebA);
+  g1.addColorStop(1, "transparent");
+  cosmosCtx.fillStyle = g1;
+  cosmosCtx.fillRect(0, 0, cw, ch);
+
+  const nx2 = cw * 0.74 + Math.sin(nebulaAngle * 0.8) * 50 - pointer.x * 20;
+  const ny2 = ch * 0.68 + Math.cos(nebulaAngle * 0.8) * 40 - pointer.y * 20;
+  const g2 = cosmosCtx.createRadialGradient(nx2, ny2, 20, nx2, ny2, Math.max(cw, ch) * 0.42);
+  g2.addColorStop(0, nebB);
+  g2.addColorStop(1, "transparent");
+  cosmosCtx.fillStyle = g2;
+  cosmosCtx.fillRect(0, 0, cw, ch);
 
   for (const s of stars) {
     s.phase += s.twinkleSpeed;
-    const alpha = 0.28 + Math.sin(s.phase) * 0.32 + s.depth * 0.3;
-    const px = (s.x + pointer.x * 28 * s.depth + cw) % cw;
-    const py = (s.y + pointer.y * 28 * s.depth + ch) % ch;
+    const alpha = 0.3 + Math.sin(s.phase) * 0.35 + s.depth * 0.3;
+    const px = (s.x + pointer.x * 30 * s.depth + cw) % cw;
+    const py = (s.y + pointer.y * 30 * s.depth + ch) % ch;
 
     cosmosCtx.beginPath();
     cosmosCtx.arc(px, py, s.r, 0, Math.PI * 2);
-    cosmosCtx.fillStyle = s.depth > 0.72 ? lightColor : `rgba(248, 250, 252, ${Math.max(0.15, alpha)})`;
+    cosmosCtx.fillStyle = s.depth > 0.72 ? lightColor : `rgba(248, 250, 252, ${Math.max(0.18, alpha)})`;
     cosmosCtx.fill();
   }
 
   for (const ws of extraWishStars) {
     ws.phase += 0.04;
-    const pulse = 1 + Math.sin(ws.phase) * 0.25;
-    const grad = cosmosCtx.createRadialGradient(ws.x, ws.y, 0, ws.x, ws.y, 18 * pulse);
+    const pulse = 1 + Math.sin(ws.phase) * 0.28;
+    const grad = cosmosCtx.createRadialGradient(ws.x, ws.y, 0, ws.x, ws.y, 20 * pulse);
     grad.addColorStop(0, "#ffffff");
     grad.addColorStop(0.35, lightColor);
     grad.addColorStop(1, "transparent");
     cosmosCtx.fillStyle = grad;
     cosmosCtx.beginPath();
-    cosmosCtx.arc(ws.x, ws.y, 18 * pulse, 0, Math.PI * 2);
+    cosmosCtx.arc(ws.x, ws.y, 20 * pulse, 0, Math.PI * 2);
     cosmosCtx.fill();
   }
 
@@ -334,7 +345,7 @@ function renderCosmos() {
     const sp = keystrokeSparks[i];
     sp.x += sp.vx;
     sp.y += sp.vy;
-    sp.life -= 0.024;
+    sp.life -= 0.022;
     if (sp.life <= 0) {
       keystrokeSparks.splice(i, 1);
       continue;
@@ -347,14 +358,14 @@ function renderCosmos() {
     cosmosCtx.globalAlpha = 1;
   }
 
-  if (Math.random() < 0.006 && shootingStars.length < 2) {
+  if (Math.random() < 0.008 && shootingStars.length < 2) {
     spawnShootingStar();
   }
   for (let i = shootingStars.length - 1; i >= 0; i--) {
     const st = shootingStars[i];
     st.x += st.vx;
     st.y += st.vy;
-    st.life -= 0.018;
+    st.life -= 0.016;
     if (st.life <= 0) {
       shootingStars.splice(i, 1);
       continue;
@@ -363,7 +374,7 @@ function renderCosmos() {
     grad.addColorStop(0, `rgba(255, 255, 255, ${st.life})`);
     grad.addColorStop(1, "transparent");
     cosmosCtx.strokeStyle = grad;
-    cosmosCtx.lineWidth = 1.6;
+    cosmosCtx.lineWidth = 1.8;
     cosmosCtx.beginPath();
     cosmosCtx.moveTo(st.x, st.y);
     cosmosCtx.lineTo(st.x - st.len, st.y - st.len * 0.5);
@@ -390,32 +401,54 @@ resizeCosmos();
 renderCosmos();
 
 /* ==========================================================================
-   2. LOGIKA TERAPKAN TEMA WARNA
+   2. TERAPKAN TEMA WARNA (CSS + GRADASI SVG LANGSUNG)
    ========================================================================== */
+function setStopColor(id, color) {
+  const el = document.getElementById(id);
+  if (el) el.setAttribute("stop-color", color);
+}
+
 function applyFriendTheme(friend) {
   const root = document.documentElement;
   const p = friend.palette;
+
   root.style.setProperty("--theme-primary", p.primary);
   root.style.setProperty("--theme-secondary", p.secondary);
   root.style.setProperty("--theme-light", p.light);
   root.style.setProperty("--theme-glow", p.glow);
 
-  root.style.setProperty("--wrap-light", p.wrapLight);
-  root.style.setProperty("--wrap-mid", p.wrapMid);
-  root.style.setProperty("--wrap-dark", p.wrapDark);
-  root.style.setProperty("--leaf-light", p.leafLight);
-  root.style.setProperty("--leaf-dark", p.leafDark);
+  // Set langsung warna stop gradasi SVG agar konsisten di semua browser
+  setStopColor("stop-wrap-back-0", p.wrapBack[0]);
+  setStopColor("stop-wrap-back-1", p.wrapBack[1]);
+  setStopColor("stop-wrap-back-2", p.wrapBack[2]);
 
-  root.style.setProperty("--flower-a-light", p.flowerALight);
-  root.style.setProperty("--flower-a-mid", p.flowerAMid);
-  root.style.setProperty("--flower-a-deep", p.flowerADeep);
+  setStopColor("stop-wrap-fl-0", p.wrapFL[0]);
+  setStopColor("stop-wrap-fl-1", p.wrapFL[1]);
 
-  root.style.setProperty("--flower-b-light", p.flowerBLight);
-  root.style.setProperty("--flower-b-mid", p.flowerBMid);
-  root.style.setProperty("--flower-b-deep", p.flowerBDeep);
+  setStopColor("stop-wrap-fr-0", p.wrapFR[0]);
+  setStopColor("stop-wrap-fr-1", p.wrapFR[1]);
 
-  root.style.setProperty("--flower-c-light", p.flowerCLight);
-  root.style.setProperty("--flower-c-deep", p.flowerCDeep);
+  setStopColor("stop-rib-0", p.ribbon[0]);
+  setStopColor("stop-rib-1", p.ribbon[1]);
+  setStopColor("stop-rib-2", p.ribbon[2]);
+
+  setStopColor("stop-leaf-0", p.leaf[0]);
+  setStopColor("stop-leaf-1", p.leaf[1]);
+
+  setStopColor("stop-fa-0", p.flowerA[0]);
+  setStopColor("stop-fa-1", p.flowerA[1]);
+  setStopColor("stop-fa-2", p.flowerA[2]);
+  setStopColor("stop-fa-3", p.flowerA[3]);
+
+  setStopColor("stop-fb-0", p.flowerB[0]);
+  setStopColor("stop-fb-1", p.flowerB[1]);
+  setStopColor("stop-fb-2", p.flowerB[2]);
+  setStopColor("stop-fb-3", p.flowerB[3]);
+
+  setStopColor("stop-fc-0", p.flowerC[0]);
+  setStopColor("stop-fc-1", p.flowerC[1]);
+  setStopColor("stop-fc-2", p.flowerC[2]);
+  setStopColor("stop-fc-3", p.flowerC[3]);
 }
 
 function switchStage(fromId, toId) {
@@ -425,7 +458,7 @@ function switchStage(fromId, toId) {
   if (toEl) {
     setTimeout(() => {
       toEl.classList.add("active");
-    }, 220);
+    }, 200);
   }
 }
 
@@ -453,7 +486,7 @@ codeInput.addEventListener("input", () => {
   clearTimeout(typingTimer);
   typingTimer = setTimeout(() => {
     astrolabeWrap.classList.remove("typing");
-  }, 600);
+  }, 550);
 });
 
 codeForm.addEventListener("submit", (e) => {
@@ -474,7 +507,7 @@ codeForm.addEventListener("submit", (e) => {
   codeInput.blur();
 
   astrolabeWrap.classList.add("portal-burst");
-  for (let i = 0; i < 28; i++) spawnKeystrokeSpark();
+  for (let i = 0; i < 34; i++) spawnKeystrokeSpark();
 
   document.getElementById("welcome-sub").textContent = matched.welcomeSub;
   document.getElementById("welcome-name").textContent = `Halo, ${matched.name}`;
@@ -503,6 +536,11 @@ let mistCheckCounter = 0;
 
 function initMistStage() {
   mistCleared = false;
+  mistCanvas.classList.remove("fade-out");
+  mistHud.style.opacity = "1";
+  mistProgressFill.style.width = "0%";
+  mistPercentText.textContent = "0% tersingkap";
+
   mistCanvas.width = window.innerWidth;
   mistCanvas.height = window.innerHeight;
 
@@ -512,8 +550,8 @@ function initMistStage() {
 
   mistCtx.globalCompositeOperation = "source-over";
   const baseGrad = mistCtx.createRadialGradient(w * 0.5, h * 0.45, 30, w * 0.5, h * 0.5, Math.max(w, h) * 0.75);
-  baseGrad.addColorStop(0, `rgba(${r + 18}, ${g + 26}, ${b + 32}, 0.96)`);
-  baseGrad.addColorStop(0.55, `rgba(${r + 6}, ${g + 10}, ${b + 16}, 0.98)`);
+  baseGrad.addColorStop(0, `rgba(${r + 22}, ${g + 32}, ${b + 38}, 0.96)`);
+  baseGrad.addColorStop(0.55, `rgba(${r + 8}, ${g + 14}, ${b + 20}, 0.98)`);
   baseGrad.addColorStop(1, "rgba(4, 7, 17, 0.99)");
   mistCtx.fillStyle = baseGrad;
   mistCtx.fillRect(0, 0, w, h);
@@ -523,7 +561,7 @@ function initMistStage() {
     const cy = Math.random() * h;
     const rad = 110 + Math.random() * 190;
     const cloud = mistCtx.createRadialGradient(cx, cy, 10, cx, cy, rad);
-    cloud.addColorStop(0, `rgba(${r + 38}, ${g + 48}, ${b + 55}, 0.22)`);
+    cloud.addColorStop(0, `rgba(${r + 42}, ${g + 54}, ${b + 62}, 0.25)`);
     cloud.addColorStop(1, "transparent");
     mistCtx.fillStyle = cloud;
     mistCtx.beginPath();
@@ -531,10 +569,10 @@ function initMistStage() {
     mistCtx.fill();
   }
 
-  for (let i = 0; i < 95; i++) {
+  for (let i = 0; i < 100; i++) {
     mistCtx.beginPath();
-    mistCtx.arc(Math.random() * w, Math.random() * h, Math.random() * 1.8 + 0.5, 0, Math.PI * 2);
-    mistCtx.fillStyle = "rgba(255, 255, 255, 0.35)";
+    mistCtx.arc(Math.random() * w, Math.random() * h, Math.random() * 1.9 + 0.5, 0, Math.PI * 2);
+    mistCtx.fillStyle = "rgba(255, 255, 255, 0.4)";
     mistCtx.fill();
   }
 }
@@ -545,10 +583,10 @@ function wipeAt(x, y) {
   mistCtx.save();
   mistCtx.globalCompositeOperation = "destination-out";
 
-  const brushRadius = Math.min(72, Math.max(48, window.innerWidth * 0.11));
+  const brushRadius = Math.min(78, Math.max(52, window.innerWidth * 0.11));
   const grad = mistCtx.createRadialGradient(x, y, brushRadius * 0.2, x, y, brushRadius);
   grad.addColorStop(0, "rgba(0, 0, 0, 1)");
-  grad.addColorStop(0.65, "rgba(0, 0, 0, 0.75)");
+  grad.addColorStop(0.65, "rgba(0, 0, 0, 0.78)");
   grad.addColorStop(1, "rgba(0, 0, 0, 0)");
 
   mistCtx.fillStyle = grad;
@@ -557,9 +595,9 @@ function wipeAt(x, y) {
   mistCtx.fill();
 
   if (lastWipePoint) {
-    mistCtx.lineWidth = brushRadius * 1.45;
+    mistCtx.lineWidth = brushRadius * 1.5;
     mistCtx.lineCap = "round";
-    mistCtx.strokeStyle = "rgba(0, 0, 0, 0.85)";
+    mistCtx.strokeStyle = "rgba(0, 0, 0, 0.88)";
     mistCtx.beginPath();
     mistCtx.moveTo(lastWipePoint.x, lastWipePoint.y);
     mistCtx.lineTo(x, y);
@@ -569,19 +607,19 @@ function wipeAt(x, y) {
 
   lastWipePoint = { x, y };
 
-  for (let i = 0; i < 2; i++) {
+  for (let i = 0; i < 3; i++) {
     keystrokeSparks.push({
       x: x + (Math.random() - 0.5) * 28,
       y: y + (Math.random() - 0.5) * 28,
-      vx: (cw / 2 - x) * 0.015 + (Math.random() - 0.5) * 1.5,
-      vy: (ch / 2 - y) * 0.015 + (Math.random() - 0.5) * 1.5,
-      r: 2.2,
+      vx: (cw / 2 - x) * 0.018 + (Math.random() - 0.5) * 1.6,
+      vy: (ch / 2 - y) * 0.018 + (Math.random() - 0.5) * 1.6,
+      r: 2.3,
       life: 1
     });
   }
 
   mistCheckCounter++;
-  if (mistCheckCounter % 6 === 0) {
+  if (mistCheckCounter % 5 === 0) {
     evaluateMistProgress();
   }
 }
@@ -604,21 +642,22 @@ function evaluateMistProgress() {
   }
 
   const ratio = Math.min(100, Math.round((cleared / total) * 100));
-  const visualPercent = Math.min(100, Math.round((ratio / 52) * 100));
+  const visualPercent = Math.min(100, Math.round((ratio / 48) * 100));
 
   mistProgressFill.style.width = `${visualPercent}%`;
   mistPercentText.textContent = `${visualPercent}% tersingkap`;
 
-  if (ratio >= 52) {
+  if (ratio >= 48) {
     mistCleared = true;
     mistPercentText.textContent = "100% tersingkap ✨";
     mistProgressFill.style.width = "100%";
     mistHud.style.opacity = "0";
+    mistCanvas.classList.add("fade-out");
 
     setTimeout(() => {
       startGardenEntrance();
       switchStage("stage-mist", "stage-garden");
-    }, 450);
+    }, 520);
   }
 }
 
@@ -639,13 +678,14 @@ window.addEventListener("pointerup", () => {
 });
 
 /* ==========================================================================
-   5. TAHAP 3 & 4: PERI CAHAYA, BUKET BOTANICAL & BISIKAN BUNGA
+   5. TAHAP 3 & 4: PERI CAHAYA, BUKET BOTANICAL RIMBUN & BISIKAN BUNGA
    ========================================================================== */
 const fairyActor = document.getElementById("fairy-actor");
 const fairyDialog = document.getElementById("fairy-dialog");
 const fairySpeech = document.getElementById("fairy-speech");
 const bouquetContainer = document.getElementById("bouquet-container");
 const gardenFooter = document.getElementById("garden-footer");
+const foliageLayer = document.getElementById("foliage-layer");
 const flowersLayer = document.getElementById("flowers-layer");
 const stardustSprigs = document.getElementById("stardust-sprigs");
 const flowerWhisper = document.getElementById("flower-whisper");
@@ -655,80 +695,120 @@ const whisperText = document.getElementById("whisper-text");
 let whisperTimeout = null;
 
 function buildLuxuryBouquet() {
+  foliageLayer.innerHTML = "";
   flowersLayer.innerHTML = "";
   stardustSprigs.innerHTML = "";
 
+  const svgNS = "http://www.w3.org/2000/svg";
+
+  // Dedaunan rimbun di kiri, kanan, dan atas buket
+  const foliagePaths = [
+    "M210 325 Q150 240 102 156",
+    "M250 325 Q310 240 358 156",
+    "M230 318 Q228 205 230 112"
+  ];
+  foliagePaths.forEach((d) => {
+    const stem = document.createElementNS(svgNS, "path");
+    stem.setAttribute("d", d);
+    stem.setAttribute("fill", "none");
+    stem.setAttribute("stroke", "url(#leafGrad)");
+    stem.setAttribute("stroke-width", "3");
+    stem.setAttribute("stroke-linecap", "round");
+    foliageLayer.appendChild(stem);
+  });
+
+  const leaves = [
+    [138, 224, -38, 19, 9.5], [120, 192, -50, 17, 8.5], [160, 200, 18, 16, 7.5], [132, 166, -15, 15, 7.5],
+    [322, 224, 38, 19, 9.5], [340, 192, 50, 17, 8.5], [300, 200, -18, 16, 7.5], [328, 166, 15, 15, 7.5],
+    [212, 142, -32, 16, 7.5], [248, 142, 32, 16, 7.5], [186, 268, -28, 18, 8.5], [274, 268, 28, 18, 8.5]
+  ];
+  leaves.forEach(([lx, ly, rot, rx, ry]) => {
+    const el = document.createElementNS(svgNS, "ellipse");
+    el.setAttribute("cx", lx);
+    el.setAttribute("cy", ly);
+    el.setAttribute("rx", rx);
+    el.setAttribute("ry", ry);
+    el.setAttribute("transform", `rotate(${rot} ${lx} ${ly})`);
+    el.setAttribute("fill", "url(#leafGrad)");
+    el.setAttribute("stroke", "rgba(255,255,255,0.25)");
+    el.setAttribute("stroke-width", "0.7");
+    foliageLayer.appendChild(el);
+  });
+
+  // Komposisi 7 bunga besar & rimbun dengan gradasi bergantian (Toska/Emerald, Biru Sapphire, dan Cahaya)
   const layout = [
-    { cx: 230, cy: 192, scale: 1.16, grad: "url(#petalMainGrad)", petals: 10, idx: 0 },
-    { cx: 174, cy: 224, scale: 1.02, grad: "url(#petalSecGrad)", petals: 9, idx: 1 },
-    { cx: 286, cy: 224, scale: 1.02, grad: "url(#petalSecGrad)", petals: 9, idx: 2 },
-    { cx: 202, cy: 146, scale: 0.88, grad: "url(#petalAccentGrad)", petals: 8, idx: 3 },
-    { cx: 262, cy: 148, scale: 0.88, grad: "url(#petalMainGrad)", petals: 8, idx: 4 },
-    { cx: 156, cy: 274, scale: 0.84, grad: "url(#petalAccentGrad)", petals: 7, idx: 1 },
-    { cx: 304, cy: 274, scale: 0.84, grad: "url(#petalMainGrad)", petals: 7, idx: 2 }
+    { cx: 230, cy: 196, scale: 1.24, grad: "url(#petalMainGrad)", petals: 10, idx: 0 },
+    { cx: 170, cy: 226, scale: 1.08, grad: "url(#petalSecGrad)", petals: 9, idx: 1 },
+    { cx: 290, cy: 226, scale: 1.08, grad: "url(#petalMainGrad)", petals: 2, idx: 2 },
+    { cx: 198, cy: 142, scale: 0.94, grad: "url(#petalSecGrad)", petals: 8, idx: 3 },
+    { cx: 264, cy: 144, scale: 0.94, grad: "url(#petalAccentGrad)", petals: 8, idx: 4 },
+    { cx: 152, cy: 278, scale: 0.9, grad: "url(#petalAccentGrad)", petals: 8, idx: 1 },
+    { cx: 308, cy: 278, scale: 0.9, grad: "url(#petalSecGrad)", petals: 8, idx: 2 }
   ];
 
-  const svgNS = "[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)";
+  layout.forEach((item, orderIdx) => {
+    const outerGroup = document.createElementNS(svgNS, "g");
+    outerGroup.setAttribute("class", "flower-node");
+    outerGroup.setAttribute("transform", `translate(${item.cx}, ${item.cy}) scale(${item.scale})`);
+    outerGroup.style.transitionDelay = `${orderIdx * 110}ms`;
 
-  layout.forEach((item) => {
-    const g = document.createElementNS(svgNS, "g");
-    g.setAttribute("class", "flower-node");
-    g.setAttribute("transform", `translate(${item.cx}, ${item.cy}) scale(${item.scale})`);
+    const innerScale = document.createElementNS(svgNS, "g");
+    innerScale.setAttribute("class", "flower-inner-scale");
 
-    for (let i = 0; i < item.petals; i++) {
-      const angle = (360 / item.petals) * i;
+    // Kelopak Luar
+    const pCount = item.petals < 7 ? 8 : item.petals;
+    for (let i = 0; i < pCount; i++) {
+      const angle = (360 / pCount) * i;
       const petal = document.createElementNS(svgNS, "path");
-      petal.setAttribute(
-        "d",
-        "M0 0 C-18 -14, -22 -42, 0 -52 C22 -42, 18 -14, 0 0 Z"
-      );
+      petal.setAttribute("d", "M0 0 C-20 -15, -24 -44, 0 -54 C24 -44, 20 -15, 0 0 Z");
       petal.setAttribute("fill", item.grad);
-      petal.setAttribute("stroke", "rgba(255,255,255,0.45)");
-      petal.setAttribute("stroke-width", "0.8");
+      petal.setAttribute("stroke", "rgba(255,255,255,0.65)");
+      petal.setAttribute("stroke-width", "1");
       petal.setAttribute("transform", `rotate(${angle})`);
-      g.appendChild(petal);
+      innerScale.appendChild(petal);
     }
 
-    const innerCount = Math.max(5, item.petals - 2);
+    // Kelopak Tengah
+    const innerCount = pCount - 2;
     for (let i = 0; i < innerCount; i++) {
-      const angle = (360 / innerCount) * i + 18;
+      const angle = (360 / innerCount) * i + 20;
       const petal = document.createElementNS(svgNS, "path");
-      petal.setAttribute(
-        "d",
-        "M0 0 C-13 -10, -15 -29, 0 -36 C15 -29, 13 -10, 0 0 Z"
-      );
+      petal.setAttribute("d", "M0 0 C-14 -11, -16 -30, 0 -37 C16 -30, 14 -11, 0 0 Z");
       petal.setAttribute("fill", item.grad);
-      petal.setAttribute("stroke", "rgba(255,255,255,0.6)");
-      petal.setAttribute("stroke-width", "0.7");
+      petal.setAttribute("stroke", "rgba(255,255,255,0.78)");
+      petal.setAttribute("stroke-width", "0.9");
       petal.setAttribute("transform", `rotate(${angle})`);
-      g.appendChild(petal);
+      innerScale.appendChild(petal);
     }
 
+    // Pusat Mahkota & Serbuk Sari
     const coreGlow = document.createElementNS(svgNS, "circle");
-    coreGlow.setAttribute("r", "11");
-    coreGlow.setAttribute("fill", "rgba(255, 255, 255, 0.35)");
-    g.appendChild(coreGlow);
+    coreGlow.setAttribute("r", "12");
+    coreGlow.setAttribute("fill", "rgba(255, 255, 255, 0.45)");
+    innerScale.appendChild(coreGlow);
 
     const coreCenter = document.createElementNS(svgNS, "circle");
-    coreCenter.setAttribute("r", "5.5");
-    coreCenter.setAttribute("fill", "#fffbeb");
-    g.appendChild(coreCenter);
+    coreCenter.setAttribute("r", "6");
+    coreCenter.setAttribute("fill", "#ffffff");
+    innerScale.appendChild(coreCenter);
 
     for (let d = 0; d < 6; d++) {
       const a = (Math.PI * 2 * d) / 6;
       const dot = document.createElementNS(svgNS, "circle");
-      dot.setAttribute("cx", Math.cos(a) * 8.5);
-      dot.setAttribute("cy", Math.sin(a) * 8.5);
-      dot.setAttribute("r", "1.4");
-      dot.setAttribute("fill", "#ffffff");
-      g.appendChild(dot);
+      dot.setAttribute("cx", Math.cos(a) * 9);
+      dot.setAttribute("cy", Math.sin(a) * 9);
+      dot.setAttribute("r", "1.6");
+      dot.setAttribute("fill", "#fef9c3");
+      innerScale.appendChild(dot);
     }
 
-    g.addEventListener("click", (ev) => {
+    outerGroup.appendChild(innerScale);
+
+    outerGroup.addEventListener("click", (ev) => {
       ev.stopPropagation();
-      g.classList.remove("tapped");
-      void g.offsetWidth;
-      g.classList.add("tapped");
+      outerGroup.classList.remove("tapped");
+      void outerGroup.offsetWidth;
+      outerGroup.classList.add("tapped");
 
       const info = currentFriend.flowers[item.idx % currentFriend.flowers.length];
       whisperTitle.textContent = `✦ ${info.title}`;
@@ -738,7 +818,7 @@ function buildLuxuryBouquet() {
       const rect = bouquetContainer.getBoundingClientRect();
       const burstX = ev.clientX || rect.left + rect.width / 2;
       const burstY = ev.clientY || rect.top + rect.height / 2;
-      spawnGardenBurst(burstX, burstY, 16);
+      spawnGardenBurst(burstX, burstY, 20);
 
       clearTimeout(whisperTimeout);
       whisperTimeout = setTimeout(() => {
@@ -746,20 +826,21 @@ function buildLuxuryBouquet() {
       }, 4200);
     });
 
-    flowersLayer.appendChild(g);
+    flowersLayer.appendChild(outerGroup);
   });
 
+  // Taburan Baby's Breath Bintang
   const babyCoords = [
-    [142, 198], [186, 174], [232, 134], [278, 176], [318, 204],
-    [136, 246], [228, 248], [322, 248], [190, 290], [272, 290]
+    [136, 198], [186, 174], [232, 130], [278, 174], [324, 202],
+    [132, 248], [228, 252], [326, 248], [188, 294], [274, 294]
   ];
   babyCoords.forEach(([bx, by]) => {
     const c = document.createElementNS(svgNS, "circle");
     c.setAttribute("cx", bx);
     c.setAttribute("cy", by);
-    c.setAttribute("r", "3.2");
+    c.setAttribute("r", "3.6");
     c.setAttribute("fill", "#ffffff");
-    c.setAttribute("opacity", "0.88");
+    c.setAttribute("opacity", "0.95");
     stardustSprigs.appendChild(c);
   });
 }
@@ -778,18 +859,18 @@ function startGardenEntrance() {
     fairyActor.classList.add("arriving");
     fairySpeech.textContent = currentFriend.fairySpeech;
     fairyDialog.classList.add("visible");
-  }, 350);
+  }, 300);
 
   setTimeout(() => {
     bouquetContainer.classList.add("bloomed");
     fairyActor.classList.remove("arriving");
     fairyActor.classList.add("resting");
-    spawnGardenBurst(window.innerWidth / 2, window.innerHeight / 2, 28);
-  }, 2400);
+    spawnGardenBurst(window.innerWidth / 2, window.innerHeight / 2, 34);
+  }, 2100);
 
   setTimeout(() => {
     gardenFooter.classList.add("visible");
-  }, 3300);
+  }, 3000);
 }
 
 /* Kanvas Partikel Magis di Sekitar Buket */
@@ -803,13 +884,13 @@ function initGardenFx() {
   gardenFxCanvas.width = rect.width;
   gardenFxCanvas.height = rect.height;
 
-  gardenParticles = Array.from({ length: 26 }, () => ({
+  gardenParticles = Array.from({ length: 34 }, () => ({
     x: Math.random() * gardenFxCanvas.width,
     y: Math.random() * gardenFxCanvas.height,
-    vx: (Math.random() - 0.5) * 0.45,
-    vy: -0.25 - Math.random() * 0.45,
-    r: 1.4 + Math.random() * 2.2,
-    alpha: Math.random() * 0.7 + 0.2,
+    vx: (Math.random() - 0.5) * 0.55,
+    vy: -0.3 - Math.random() * 0.5,
+    r: 1.6 + Math.random() * 2.4,
+    alpha: Math.random() * 0.75 + 0.25,
     burst: false
   }));
 
@@ -826,13 +907,13 @@ function spawnGardenBurst(clientX, clientY, count) {
 
   for (let i = 0; i < count; i++) {
     const a = Math.random() * Math.PI * 2;
-    const spd = 1 + Math.random() * 2.8;
+    const spd = 1.2 + Math.random() * 3;
     gardenParticles.push({
       x: lx,
       y: ly,
       vx: Math.cos(a) * spd,
       vy: Math.sin(a) * spd,
-      r: 2 + Math.random() * 2.5,
+      r: 2.2 + Math.random() * 2.6,
       alpha: 1,
       burst: true
     });
@@ -845,7 +926,7 @@ function renderGardenFx() {
   const h = gardenFxCanvas.height;
   gfxCtx.clearRect(0, 0, w, h);
 
-  const lightColor = currentFriend ? currentFriend.palette.light : "#a7f3d0";
+  const lightColor = currentFriend ? currentFriend.palette.light : "#99f6e4";
 
   for (let i = gardenParticles.length - 1; i >= 0; i--) {
     const p = gardenParticles[i];
@@ -853,7 +934,7 @@ function renderGardenFx() {
     p.y += p.vy;
 
     if (p.burst) {
-      p.alpha -= 0.025;
+      p.alpha -= 0.024;
       if (p.alpha <= 0) {
         gardenParticles.splice(i, 1);
         continue;
@@ -891,9 +972,9 @@ const prevChapterBtn = document.getElementById("prev-chapter-btn");
 const nextChapterBtn = document.getElementById("next-chapter-btn");
 
 const CONSTELLATION_SVGS = [
-  `<svg width="140" height="46" viewBox="0 0 140 46"><polyline points="18,32 48,14 82,26 120,10" fill="none" stroke="var(--theme-light)" stroke-width="1.2" stroke-dasharray="3 3"/><circle cx="18" cy="32" r="3" fill="#fff"/><circle cx="48" cy="14" r="3.5" fill="var(--theme-light)"/><circle cx="82" cy="26" r="3" fill="#fff"/><circle cx="120" cy="10" r="4" fill="var(--theme-secondary)"/></svg>`,
-  `<svg width="140" height="46" viewBox="0 0 140 46"><polygon points="70,6 92,24 70,40 48,24" fill="none" stroke="var(--theme-light)" stroke-width="1.2"/><circle cx="70" cy="6" r="3.5" fill="#fff"/><circle cx="92" cy="24" r="3" fill="var(--theme-secondary)"/><circle cx="70" cy="40" r="3.5" fill="#fff"/><circle cx="48" cy="24" r="3" fill="var(--theme-light)"/></svg>`,
-  `<svg width="140" height="46" viewBox="0 0 140 46"><path d="M24,34 Q70,4 116,34" fill="none" stroke="var(--theme-light)" stroke-width="1.2" stroke-dasharray="2 3"/><circle cx="24" cy="34" r="3" fill="#fff"/><circle cx="70" cy="14" r="4.5" fill="var(--theme-light)"/><circle cx="116" cy="34" r="3" fill="#fff"/></svg>`
+  `<svg width="140" height="46" viewBox="0 0 140 46"><polyline points="18,32 48,14 82,26 120,10" fill="none" stroke="var(--theme-light)" stroke-width="1.3" stroke-dasharray="3 3"/><circle cx="18" cy="32" r="3" fill="#fff"/><circle cx="48" cy="14" r="3.5" fill="var(--theme-light)"/><circle cx="82" cy="26" r="3" fill="#fff"/><circle cx="120" cy="10" r="4" fill="var(--theme-secondary)"/></svg>`,
+  `<svg width="140" height="46" viewBox="0 0 140 46"><polygon points="70,6 92,24 70,40 48,24" fill="none" stroke="var(--theme-light)" stroke-width="1.3"/><circle cx="70" cy="6" r="3.5" fill="#fff"/><circle cx="92" cy="24" r="3" fill="var(--theme-secondary)"/><circle cx="70" cy="40" r="3.5" fill="#fff"/><circle cx="48" cy="24" r="3" fill="var(--theme-light)"/></svg>`,
+  `<svg width="140" height="46" viewBox="0 0 140 46"><path d="M24,34 Q70,4 116,34" fill="none" stroke="var(--theme-light)" stroke-width="1.3" stroke-dasharray="2 3"/><circle cx="24" cy="34" r="3" fill="#fff"/><circle cx="70" cy="14" r="4.5" fill="var(--theme-light)"/><circle cx="116" cy="34" r="3" fill="#fff"/></svg>`
 ];
 
 document.getElementById("open-letter-btn").addEventListener("click", () => {
