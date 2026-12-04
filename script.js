@@ -7,21 +7,21 @@
 const FRIENDS_DATA = {
   mboto: {
     name: "Dindaaaa",
-    welcomeSub: "Sinyal Panggilan dari Jinta",
-    welcomeLine: "Ruang ini sudah aku siapkan khusus buat kamu.",
-    fairySpeech: "Hai Dindaaaa! Aku titipkan cahaya dari semesta sebelah—katanya ada yang mau ngasih ini biar hari kamu makin cerah dan semangat.",
+    welcomeSub: "Sinyal Zamrud Terdeteksi",
+    welcomeLine: "Ruang kosmik bernuansa hijau segar dengan percikan cahaya biru ini sudah disiapkan khusus buat kamu.",
+    fairySpeech: "Hai Dindaaaa! Aku titipan cahaya dari semesta sebelah—katanya ada yang mau ngasih ini biar hari kamu makin segar dan senyum-senyum sendiri.",
     palette: {
       primary: "#34d399",
       secondary: "#38bdf8",
       light: "#a7f3d0",
-      glow: "rgba(52, 211, 153, 0.42)",
-      nebulaA: "rgba(16, 185, 129, 0.24)",
-      nebulaB: "rgba(56, 189, 248, 0.18)",
+      glow: "rgba(52, 211, 153, 0.45)",
+      nebulaA: "rgba(16, 185, 129, 0.28)",
+      nebulaB: "rgba(56, 189, 248, 0.22)",
       mistTint: [10, 42, 34],
-      wrapBack: ["#1c5243", "#10332b", "#071a16"],
-      wrapFL: ["#276b58", "#071a16"],
-      wrapFR: ["#154236", "#071a16"],
-      ribbon: ["#38bdf8", "#a7f3d0", "#34d399"],
+      wrapBack: ["#1e5c4a", "#10382e", "#071c17"],
+      wrapFL: ["#2b7862", "#071c17"],
+      wrapFR: ["#16473a", "#071c17"],
+      ribbon: ["#38bdf8", "#ffffff", "#34d399"],
       leaf: ["#6ee7b7", "#047857"],
       flowerA: ["#ffffff", "#a7f3d0", "#22c55e", "#047857"],
       flowerB: ["#ffffff", "#bae6fd", "#38bdf8", "#0369a1"],
@@ -52,7 +52,7 @@ const FRIENDS_DATA = {
         ]
       },
       {
-        tag: "Bab III • Harapan Untukmu",
+        tag: "Bab III • Harapan Kosmik",
         heading: "Untuk Hari-Harimu ke Depan",
         paragraphs: [
           "Semoga di balik semua candaan dan kesibukan kamu, semesta selalu kasih ruang yang teduh buat kamu istirahat dan ngerasa cukup.",
@@ -64,21 +64,21 @@ const FRIENDS_DATA = {
 
   dongko: {
     name: "Naiiii",
-    welcomeSub: "Sinyal Dari Jinta Terdeteksi",
-    welcomeLine: "Langit malam yang tenang dan sunyi ini dibuat khusus untuk menyambut kehadiranmu.",
-    fairySpeech: "Halo Naiiii... warna biru di langit ini sudah menunggumu sejak tadi. Ini persembahan kecil dari aku, khusus untukmu.",
+    welcomeSub: "Sinyal Bintang Biru Terdeteksi",
+    welcomeLine: "Langit malam sapphire yang tenang dan jernih ini disimpan khusus untuk menyambut kehadiranmu.",
+    fairySpeech: "Halo Naiiii... Cahaya biru di langit ini sudah menunggumu sejak tadi. Ini persembahan kecil yang teduh, khusus untukmu.",
     palette: {
       primary: "#38bdf8",
       secondary: "#818cf8",
       light: "#bae6fd",
-      glow: "rgba(56, 189, 248, 0.42)",
-      nebulaA: "rgba(37, 99, 235, 0.25)",
-      nebulaB: "rgba(129, 140, 248, 0.2)",
+      glow: "rgba(56, 189, 248, 0.45)",
+      nebulaA: "rgba(37, 99, 235, 0.28)",
+      nebulaB: "rgba(129, 140, 248, 0.24)",
       mistTint: [10, 26, 56],
-      wrapBack: ["#1d4073", "#102547", "#071226"],
-      wrapFL: ["#275496", "#071226"],
-      wrapFR: ["#142e59", "#071226"],
-      ribbon: ["#818cf8", "#bae6fd", "#38bdf8"],
+      wrapBack: ["#1e4680", "#10284d", "#071329"],
+      wrapFL: ["#2b5da6", "#071329"],
+      wrapFR: ["#153361", "#071329"],
+      ribbon: ["#818cf8", "#ffffff", "#38bdf8"],
       leaf: ["#7dd3fc", "#1d4ed8"],
       flowerA: ["#ffffff", "#bae6fd", "#38bdf8", "#0369a1"],
       flowerB: ["#ffffff", "#c7d2fe", "#6366f1", "#3730a3"],
@@ -121,21 +121,21 @@ const FRIENDS_DATA = {
 
   sumber: {
     name: "Ellll",
-    welcomeSub: "Sinyal Dari Jinta Terdeteksi",
+    welcomeSub: "Sinyal Nebula Teal Terdeteksi",
     welcomeLine: "Perpaduan cahaya biru laut dan hijau toska yang luas ini dirangkai khusus buat menemani langkahmu.",
     fairySpeech: "Hai Ellll! Peri cahaya datang membawa perpaduan biru dan hijau dari ujung nebula—hangat, ceria, sekaligus tenang buat kamu!",
     palette: {
       primary: "#2dd4bf",
       secondary: "#38bdf8",
       light: "#99f6e4",
-      glow: "rgba(45, 212, 191, 0.44)",
-      nebulaA: "rgba(20, 184, 166, 0.24)",
-      nebulaB: "rgba(14, 165, 233, 0.24)",
+      glow: "rgba(45, 212, 191, 0.48)",
+      nebulaA: "rgba(20, 184, 166, 0.28)",
+      nebulaB: "rgba(14, 165, 233, 0.28)",
       mistTint: [9, 36, 48],
-      wrapBack: ["#1b5261", "#0f333e", "#071820"],
-      wrapFL: ["#236c7f", "#071820"],
-      wrapFR: ["#12414f", "#071820"],
-      ribbon: ["#38bdf8", "#99f6e4", "#2dd4bf"],
+      wrapBack: ["#1d5b6c", "#0f3742", "#071b24"],
+      wrapFL: ["#27778c", "#071b24"],
+      wrapFR: ["#144654", "#071b24"],
+      ribbon: ["#38bdf8", "#ffffff", "#2dd4bf"],
       leaf: ["#5eead4", "#0f766e"],
       flowerA: ["#ffffff", "#99f6e4", "#14b8a6", "#0f766e"],
       flowerB: ["#ffffff", "#bae6fd", "#38bdf8", "#0369a1"],
@@ -145,7 +145,7 @@ const FRIENDS_DATA = {
       { title: "Mawar Lagoon", whisper: "Perpaduan ceria dan tenang—persis seperti warna favoritmu." },
       { title: "Peony Aqua", whisper: "Biar hari-harimu selalu punya alasan buat senyum kecil sekaligus merasa damai." },
       { title: "Lily Toska", whisper: "Terima kasih sudah jadi teman yang asyik diajak bercanda sekaligus bisa diandalkan." },
-      { title: "Lotus Samudra", whisper: "Luas, nyaman, dan selalu punya cara unik buat bikin suasana jadi hidup." },
+      { title: "Lotus Samudra", whisper: "Luas, adem, dan selalu punya cara unik buat bikin suasana jadi hidup." },
       { title: "Kuncup Nebula", whisper: "Semoga semua mimpi baikmu berlayar mulus tanpa badai berarti." }
     ],
     letterChapters: [
@@ -250,13 +250,13 @@ function resizeCosmos() {
 }
 
 function initStars() {
-  const count = Math.min(240, Math.floor((cw * ch) / 6200));
+  const count = Math.min(250, Math.floor((cw * ch) / 5800));
   stars = Array.from({ length: count }, () => ({
     x: Math.random() * cw,
     y: Math.random() * ch,
-    r: Math.random() * 1.85 + 0.4,
+    r: Math.random() * 1.9 + 0.45,
     depth: Math.random() * 0.9 + 0.15,
-    twinkleSpeed: Math.random() * 0.03 + 0.01,
+    twinkleSpeed: Math.random() * 0.032 + 0.01,
     phase: Math.random() * Math.PI * 2
   }));
 }
@@ -267,7 +267,7 @@ function spawnShootingStar() {
     y: Math.random() * ch * 0.35,
     vx: 7.5 + Math.random() * 5,
     vy: 3.8 + Math.random() * 2.5,
-    len: 75 + Math.random() * 65,
+    len: 80 + Math.random() * 65,
     life: 1
   });
 }
@@ -282,7 +282,7 @@ function spawnKeystrokeSpark() {
     y: cy + Math.sin(angle) * radius,
     vx: Math.cos(angle) * (1.3 + Math.random() * 1.8),
     vy: Math.sin(angle) * (1.3 + Math.random() * 1.8),
-    r: 2 + Math.random() * 2.2,
+    r: 2.1 + Math.random() * 2.2,
     life: 1
   });
 }
@@ -292,25 +292,24 @@ function renderCosmos() {
 
   pointer.x += (pointer.targetX - pointer.x) * 0.05;
   pointer.y += (pointer.targetY - pointer.y) * 0.05;
-  nebulaAngle += 0.0022;
+  nebulaAngle += 0.0025;
 
   const primaryColor = currentFriend ? currentFriend.palette.primary : "#2dd4bf";
   const lightColor = currentFriend ? currentFriend.palette.light : "#99f6e4";
-  const nebA = currentFriend ? currentFriend.palette.nebulaA : "rgba(20, 184, 166, 0.2)";
-  const nebB = currentFriend ? currentFriend.palette.nebulaB : "rgba(56, 189, 248, 0.18)";
+  const nebA = currentFriend ? currentFriend.palette.nebulaA : "rgba(20, 184, 166, 0.24)";
+  const nebB = currentFriend ? currentFriend.palette.nebulaB : "rgba(56, 189, 248, 0.22)";
 
-  // Awan nebula bergerak di kanvas agar terasa hidup sejak awal
-  const nx1 = cw * 0.28 + Math.cos(nebulaAngle) * 45 + pointer.x * 20;
-  const ny1 = ch * 0.32 + Math.sin(nebulaAngle) * 35 + pointer.y * 20;
-  const g1 = cosmosCtx.createRadialGradient(nx1, ny1, 20, nx1, ny1, Math.max(cw, ch) * 0.45);
+  const nx1 = cw * 0.26 + Math.cos(nebulaAngle) * 55 + pointer.x * 24;
+  const ny1 = ch * 0.3 + Math.sin(nebulaAngle) * 42 + pointer.y * 24;
+  const g1 = cosmosCtx.createRadialGradient(nx1, ny1, 20, nx1, ny1, Math.max(cw, ch) * 0.48);
   g1.addColorStop(0, nebA);
   g1.addColorStop(1, "transparent");
   cosmosCtx.fillStyle = g1;
   cosmosCtx.fillRect(0, 0, cw, ch);
 
-  const nx2 = cw * 0.74 + Math.sin(nebulaAngle * 0.8) * 50 - pointer.x * 20;
-  const ny2 = ch * 0.68 + Math.cos(nebulaAngle * 0.8) * 40 - pointer.y * 20;
-  const g2 = cosmosCtx.createRadialGradient(nx2, ny2, 20, nx2, ny2, Math.max(cw, ch) * 0.42);
+  const nx2 = cw * 0.75 + Math.sin(nebulaAngle * 0.85) * 55 - pointer.x * 24;
+  const ny2 = ch * 0.68 + Math.cos(nebulaAngle * 0.85) * 45 - pointer.y * 24;
+  const g2 = cosmosCtx.createRadialGradient(nx2, ny2, 20, nx2, ny2, Math.max(cw, ch) * 0.45);
   g2.addColorStop(0, nebB);
   g2.addColorStop(1, "transparent");
   cosmosCtx.fillStyle = g2;
@@ -319,8 +318,8 @@ function renderCosmos() {
   for (const s of stars) {
     s.phase += s.twinkleSpeed;
     const alpha = 0.3 + Math.sin(s.phase) * 0.35 + s.depth * 0.3;
-    const px = (s.x + pointer.x * 30 * s.depth + cw) % cw;
-    const py = (s.y + pointer.y * 30 * s.depth + ch) % ch;
+    const px = (s.x + pointer.x * 32 * s.depth + cw) % cw;
+    const py = (s.y + pointer.y * 32 * s.depth + ch) % ch;
 
     cosmosCtx.beginPath();
     cosmosCtx.arc(px, py, s.r, 0, Math.PI * 2);
@@ -358,7 +357,7 @@ function renderCosmos() {
     cosmosCtx.globalAlpha = 1;
   }
 
-  if (Math.random() < 0.008 && shootingStars.length < 2) {
+  if (Math.random() < 0.01 && shootingStars.length < 2) {
     spawnShootingStar();
   }
   for (let i = shootingStars.length - 1; i >= 0; i--) {
@@ -417,7 +416,6 @@ function applyFriendTheme(friend) {
   root.style.setProperty("--theme-light", p.light);
   root.style.setProperty("--theme-glow", p.glow);
 
-  // Set langsung warna stop gradasi SVG agar konsisten di semua browser
   setStopColor("stop-wrap-back-0", p.wrapBack[0]);
   setStopColor("stop-wrap-back-1", p.wrapBack[1]);
   setStopColor("stop-wrap-back-2", p.wrapBack[2]);
@@ -597,7 +595,7 @@ function wipeAt(x, y) {
   if (lastWipePoint) {
     mistCtx.lineWidth = brushRadius * 1.5;
     mistCtx.lineCap = "round";
-    mistCtx.strokeStyle = "rgba(0, 0, 0, 0.88)";
+    mistCtx.strokeStyle = "rgba(0, 0, 0, 0.88)");
     mistCtx.beginPath();
     mistCtx.moveTo(lastWipePoint.x, lastWipePoint.y);
     mistCtx.lineTo(x, y);
@@ -678,7 +676,7 @@ window.addEventListener("pointerup", () => {
 });
 
 /* ==========================================================================
-   5. TAHAP 3 & 4: PERI CAHAYA, BUKET BOTANICAL RIMBUN & BISIKAN BUNGA
+   5. TAHAP 3 & 4: PERI CAHAYA, BUKET BOTANICAL BERDETAIL & BISIKAN BUNGA
    ========================================================================== */
 const fairyActor = document.getElementById("fairy-actor");
 const fairyDialog = document.getElementById("fairy-dialog");
@@ -694,6 +692,16 @@ const whisperText = document.getElementById("whisper-text");
 
 let whisperTimeout = null;
 
+function createPetalPath(svgNS, d, fill, stroke, strokeWidth, transformStr) {
+  const p = document.createElementNS(svgNS, "path");
+  p.setAttribute("d", d);
+  p.setAttribute("fill", fill);
+  p.setAttribute("stroke", stroke);
+  p.setAttribute("stroke-width", strokeWidth);
+  if (transformStr) p.setAttribute("transform", transformStr);
+  return p;
+}
+
 function buildLuxuryBouquet() {
   foliageLayer.innerHTML = "";
   flowersLayer.innerHTML = "";
@@ -701,11 +709,13 @@ function buildLuxuryBouquet() {
 
   const svgNS = "http://www.w3.org/2000/svg";
 
-  // Dedaunan rimbun di kiri, kanan, dan atas buket
+  // Dedaunan & tangkai aksen di sekeliling buket
   const foliagePaths = [
-    "M210 325 Q150 240 102 156",
-    "M250 325 Q310 240 358 156",
-    "M230 318 Q228 205 230 112"
+    "M210 325 Q148 238 98 152",
+    "M250 325 Q312 238 362 152",
+    "M230 318 Q228 202 230 106",
+    "M192 330 Q124 268 76 210",
+    "M268 330 Q336 268 384 210"
   ];
   foliagePaths.forEach((d) => {
     const stem = document.createElementNS(svgNS, "path");
@@ -718,9 +728,10 @@ function buildLuxuryBouquet() {
   });
 
   const leaves = [
-    [138, 224, -38, 19, 9.5], [120, 192, -50, 17, 8.5], [160, 200, 18, 16, 7.5], [132, 166, -15, 15, 7.5],
-    [322, 224, 38, 19, 9.5], [340, 192, 50, 17, 8.5], [300, 200, -18, 16, 7.5], [328, 166, 15, 15, 7.5],
-    [212, 142, -32, 16, 7.5], [248, 142, 32, 16, 7.5], [186, 268, -28, 18, 8.5], [274, 268, 28, 18, 8.5]
+    [136, 222, -40, 20, 9.5], [116, 188, -52, 18, 8.5], [158, 198, 18, 16, 7.5], [128, 162, -16, 15, 7.5],
+    [324, 222, 40, 20, 9.5], [344, 188, 52, 18, 8.5], [302, 198, -18, 16, 7.5], [332, 162, 16, 15, 7.5],
+    [210, 138, -32, 16, 7.5], [250, 138, 32, 16, 7.5], [182, 268, -28, 18, 8.5], [278, 268, 28, 18, 8.5],
+    [98, 232, -44, 16, 7.5], [362, 232, 44, 16, 7.5]
   ];
   leaves.forEach(([lx, ly, rot, rx, ry]) => {
     const el = document.createElementNS(svgNS, "ellipse");
@@ -730,20 +741,20 @@ function buildLuxuryBouquet() {
     el.setAttribute("ry", ry);
     el.setAttribute("transform", `rotate(${rot} ${lx} ${ly})`);
     el.setAttribute("fill", "url(#leafGrad)");
-    el.setAttribute("stroke", "rgba(255,255,255,0.25)");
-    el.setAttribute("stroke-width", "0.7");
+    el.setAttribute("stroke", "rgba(255,255,255,0.32)");
+    el.setAttribute("stroke-width", "0.8");
     foliageLayer.appendChild(el);
   });
 
-  // Komposisi 7 bunga besar & rimbun dengan gradasi bergantian (Toska/Emerald, Biru Sapphire, dan Cahaya)
+  // 7 bunga dengan variasi bentuk kelopak bertingkat (peony berlapis & mawar berlekuk)
   const layout = [
-    { cx: 230, cy: 196, scale: 1.24, grad: "url(#petalMainGrad)", petals: 10, idx: 0 },
-    { cx: 170, cy: 226, scale: 1.08, grad: "url(#petalSecGrad)", petals: 9, idx: 1 },
-    { cx: 290, cy: 226, scale: 1.08, grad: "url(#petalMainGrad)", petals: 2, idx: 2 },
-    { cx: 198, cy: 142, scale: 0.94, grad: "url(#petalSecGrad)", petals: 8, idx: 3 },
-    { cx: 264, cy: 144, scale: 0.94, grad: "url(#petalAccentGrad)", petals: 8, idx: 4 },
-    { cx: 152, cy: 278, scale: 0.9, grad: "url(#petalAccentGrad)", petals: 8, idx: 1 },
-    { cx: 308, cy: 278, scale: 0.9, grad: "url(#petalSecGrad)", petals: 8, idx: 2 }
+    { cx: 230, cy: 196, scale: 1.25, grad: "url(#petalMainGrad)", petals: 10, idx: 0, styleType: "peony" },
+    { cx: 168, cy: 226, scale: 1.08, grad: "url(#petalSecGrad)", petals: 9, idx: 1, styleType: "rose" },
+    { cx: 292, cy: 226, scale: 1.08, grad: "url(#petalMainGrad)", petals: 9, idx: 2, styleType: "rose" },
+    { cx: 196, cy: 140, scale: 0.95, grad: "url(#petalSecGrad)", petals: 8, idx: 3, styleType: "peony" },
+    { cx: 266, cy: 142, scale: 0.95, grad: "url(#petalAccentGrad)", petals: 8, idx: 4, styleType: "peony" },
+    { cx: 150, cy: 280, scale: 0.9, grad: "url(#petalAccentGrad)", petals: 8, idx: 1, styleType: "rose" },
+    { cx: 310, cy: 280, scale: 0.9, grad: "url(#petalSecGrad)", petals: 8, idx: 2, styleType: "rose" }
   ];
 
   layout.forEach((item, orderIdx) => {
@@ -755,50 +766,70 @@ function buildLuxuryBouquet() {
     const innerScale = document.createElementNS(svgNS, "g");
     innerScale.setAttribute("class", "flower-inner-scale");
 
-    // Kelopak Luar
-    const pCount = item.petals < 7 ? 8 : item.petals;
+    // Aura halus di balik tiap kuntum
+    const halo = document.createElementNS(svgNS, "circle");
+    halo.setAttribute("r", "34");
+    halo.setAttribute("fill", "rgba(255, 255, 255, 0.14)");
+    innerScale.appendChild(halo);
+
+    // Lapisan 1: Kelopak Luar
+    const pCount = item.petals;
     for (let i = 0; i < pCount; i++) {
       const angle = (360 / pCount) * i;
-      const petal = document.createElementNS(svgNS, "path");
-      petal.setAttribute("d", "M0 0 C-20 -15, -24 -44, 0 -54 C24 -44, 20 -15, 0 0 Z");
-      petal.setAttribute("fill", item.grad);
-      petal.setAttribute("stroke", "rgba(255,255,255,0.65)");
-      petal.setAttribute("stroke-width", "1");
-      petal.setAttribute("transform", `rotate(${angle})`);
-      innerScale.appendChild(petal);
+      const d =
+        item.styleType === "rose"
+          ? "M0 0 C-22 -14, -26 -42, 0 -55 C26 -42, 22 -14, 0 0 Z"
+          : "M0 0 C-24 -18, -22 -48, 0 -53 C22 -48, 24 -18, 0 0 Z";
+      innerScale.appendChild(
+        createPetalPath(svgNS, d, item.grad, "rgba(255,255,255,0.72)", "1.05", `rotate(${angle})`)
+      );
     }
 
-    // Kelopak Tengah
-    const innerCount = pCount - 2;
+    // Lapisan 2: Kelopak Tengah
+    const midCount = pCount - 2;
+    for (let i = 0; i < midCount; i++) {
+      const angle = (360 / midCount) * i + 22;
+      innerScale.appendChild(
+        createPetalPath(
+          svgNS,
+          "M0 0 C-16 -12, -18 -32, 0 -39 C18 -32, 16 -12, 0 0 Z",
+          item.grad,
+          "rgba(255,255,255,0.85)",
+          "0.95",
+          `rotate(${angle})`
+        )
+      );
+    }
+
+    // Lapisan 3: Kelopak Dalam Melingkar
+    const innerCount = 5;
     for (let i = 0; i < innerCount; i++) {
-      const angle = (360 / innerCount) * i + 20;
-      const petal = document.createElementNS(svgNS, "path");
-      petal.setAttribute("d", "M0 0 C-14 -11, -16 -30, 0 -37 C16 -30, 14 -11, 0 0 Z");
-      petal.setAttribute("fill", item.grad);
-      petal.setAttribute("stroke", "rgba(255,255,255,0.78)");
-      petal.setAttribute("stroke-width", "0.9");
-      petal.setAttribute("transform", `rotate(${angle})`);
-      innerScale.appendChild(petal);
+      const angle = (360 / innerCount) * i + 12;
+      innerScale.appendChild(
+        createPetalPath(
+          svgNS,
+          "M0 0 C-10 -8, -11 -20, 0 -24 C11 -20, 10 -8, 0 0 Z",
+          "rgba(255, 255, 255, 0.72)",
+          "rgba(255,255,255,0.9)",
+          "0.8",
+          `rotate(${angle})`
+        )
+      );
     }
 
-    // Pusat Mahkota & Serbuk Sari
-    const coreGlow = document.createElementNS(svgNS, "circle");
-    coreGlow.setAttribute("r", "12");
-    coreGlow.setAttribute("fill", "rgba(255, 255, 255, 0.45)");
-    innerScale.appendChild(coreGlow);
-
+    // Mahkota Tengah & Serbuk Sari Berkilau
     const coreCenter = document.createElementNS(svgNS, "circle");
-    coreCenter.setAttribute("r", "6");
+    coreCenter.setAttribute("r", "6.2");
     coreCenter.setAttribute("fill", "#ffffff");
     innerScale.appendChild(coreCenter);
 
-    for (let d = 0; d < 6; d++) {
-      const a = (Math.PI * 2 * d) / 6;
+    for (let d = 0; d < 8; d++) {
+      const a = (Math.PI * 2 * d) / 8;
       const dot = document.createElementNS(svgNS, "circle");
-      dot.setAttribute("cx", Math.cos(a) * 9);
-      dot.setAttribute("cy", Math.sin(a) * 9);
-      dot.setAttribute("r", "1.6");
-      dot.setAttribute("fill", "#fef9c3");
+      dot.setAttribute("cx", Math.cos(a) * 10.5);
+      dot.setAttribute("cy", Math.sin(a) * 10.5);
+      dot.setAttribute("r", "1.7");
+      dot.setAttribute("fill", "#fef08a");
       innerScale.appendChild(dot);
     }
 
@@ -818,7 +849,7 @@ function buildLuxuryBouquet() {
       const rect = bouquetContainer.getBoundingClientRect();
       const burstX = ev.clientX || rect.left + rect.width / 2;
       const burstY = ev.clientY || rect.top + rect.height / 2;
-      spawnGardenBurst(burstX, burstY, 20);
+      spawnGardenBurst(burstX, burstY, 22);
 
       clearTimeout(whisperTimeout);
       whisperTimeout = setTimeout(() => {
@@ -829,10 +860,11 @@ function buildLuxuryBouquet() {
     flowersLayer.appendChild(outerGroup);
   });
 
-  // Taburan Baby's Breath Bintang
+  // Taburan Baby's Breath & Kilau Bintang di Sela Buket
   const babyCoords = [
-    [136, 198], [186, 174], [232, 130], [278, 174], [324, 202],
-    [132, 248], [228, 252], [326, 248], [188, 294], [274, 294]
+    [134, 198], [186, 174], [232, 128], [278, 174], [326, 202],
+    [130, 248], [228, 252], [328, 248], [188, 296], [274, 296],
+    [230, 158], [154, 158], [308, 158]
   ];
   babyCoords.forEach(([bx, by]) => {
     const c = document.createElementNS(svgNS, "circle");
@@ -865,7 +897,7 @@ function startGardenEntrance() {
     bouquetContainer.classList.add("bloomed");
     fairyActor.classList.remove("arriving");
     fairyActor.classList.add("resting");
-    spawnGardenBurst(window.innerWidth / 2, window.innerHeight / 2, 34);
+    spawnGardenBurst(window.innerWidth / 2, window.innerHeight / 2, 36);
   }, 2100);
 
   setTimeout(() => {
@@ -873,7 +905,7 @@ function startGardenEntrance() {
   }, 3000);
 }
 
-/* Kanvas Partikel Magis di Sekitar Buket */
+/* Kanvas Partikel Magis & Kilau Bintang di Sekitar Buket */
 const gardenFxCanvas = document.getElementById("garden-fx-canvas");
 const gfxCtx = gardenFxCanvas.getContext("2d");
 let gardenParticles = [];
@@ -884,13 +916,14 @@ function initGardenFx() {
   gardenFxCanvas.width = rect.width;
   gardenFxCanvas.height = rect.height;
 
-  gardenParticles = Array.from({ length: 34 }, () => ({
+  gardenParticles = Array.from({ length: 42 }, () => ({
     x: Math.random() * gardenFxCanvas.width,
     y: Math.random() * gardenFxCanvas.height,
-    vx: (Math.random() - 0.5) * 0.55,
-    vy: -0.3 - Math.random() * 0.5,
-    r: 1.6 + Math.random() * 2.4,
+    vx: (Math.random() - 0.5) * 0.65,
+    vy: -0.35 - Math.random() * 0.55,
+    r: 1.8 + Math.random() * 2.6,
     alpha: Math.random() * 0.75 + 0.25,
+    twinkle: Math.random() * Math.PI * 2,
     burst: false
   }));
 
@@ -907,14 +940,15 @@ function spawnGardenBurst(clientX, clientY, count) {
 
   for (let i = 0; i < count; i++) {
     const a = Math.random() * Math.PI * 2;
-    const spd = 1.2 + Math.random() * 3;
+    const spd = 1.2 + Math.random() * 3.2;
     gardenParticles.push({
       x: lx,
       y: ly,
       vx: Math.cos(a) * spd,
       vy: Math.sin(a) * spd,
-      r: 2.2 + Math.random() * 2.6,
+      r: 2.3 + Math.random() * 2.7,
       alpha: 1,
+      twinkle: Math.random() * Math.PI * 2,
       burst: true
     });
   }
@@ -927,14 +961,16 @@ function renderGardenFx() {
   gfxCtx.clearRect(0, 0, w, h);
 
   const lightColor = currentFriend ? currentFriend.palette.light : "#99f6e4";
+  const primaryColor = currentFriend ? currentFriend.palette.primary : "#2dd4bf";
 
   for (let i = gardenParticles.length - 1; i >= 0; i--) {
     const p = gardenParticles[i];
     p.x += p.vx;
     p.y += p.vy;
+    p.twinkle += 0.06;
 
     if (p.burst) {
-      p.alpha -= 0.024;
+      p.alpha -= 0.022;
       if (p.alpha <= 0) {
         gardenParticles.splice(i, 1);
         continue;
@@ -945,12 +981,16 @@ function renderGardenFx() {
       if (p.x > w + 10) p.x = -10;
     }
 
+    const glowFactor = 0.75 + Math.sin(p.twinkle) * 0.25;
+    gfxCtx.save();
+    gfxCtx.globalAlpha = Math.max(0, p.alpha * glowFactor);
+    gfxCtx.fillStyle = i % 3 === 0 ? primaryColor : lightColor;
+    gfxCtx.shadowColor = lightColor;
+    gfxCtx.shadowBlur = 10;
     gfxCtx.beginPath();
     gfxCtx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-    gfxCtx.fillStyle = lightColor;
-    gfxCtx.globalAlpha = Math.max(0, p.alpha);
     gfxCtx.fill();
-    gfxCtx.globalAlpha = 1;
+    gfxCtx.restore();
   }
 
   requestAnimationFrame(renderGardenFx);
