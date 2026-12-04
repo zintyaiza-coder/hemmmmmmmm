@@ -3,7 +3,7 @@
   --theme-primary: #2dd4bf;
   --theme-secondary: #38bdf8;
   --theme-light: #99f6e4;
-  --theme-glow: rgba(45, 212, 191, 0.42);
+  --theme-glow: rgba(45, 212, 191, 0.45);
 
   --font-serif: "Cormorant Garamond", Georgia, serif;
   --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
@@ -80,26 +80,27 @@ body {
   inset: 0;
   z-index: 1;
   pointer-events: none;
-  background: radial-gradient(circle at 50% 45%, transparent 30%, rgba(2, 5, 14, 0.78) 100%);
+  background: radial-gradient(circle at 50% 45%, transparent 28%, rgba(2, 5, 14, 0.76) 100%);
 }
 
 .aurora-veil {
   position: fixed;
-  inset: -18%;
+  inset: -20%;
   z-index: 1;
   pointer-events: none;
-  opacity: 0.52;
+  opacity: 0.62;
   background:
-    radial-gradient(ellipse at 24% 28%, var(--theme-glow), transparent 56%),
-    radial-gradient(ellipse at 76% 68%, rgba(56, 189, 248, 0.28), transparent 58%);
+    radial-gradient(ellipse at 22% 26%, var(--theme-glow), transparent 56%),
+    radial-gradient(ellipse at 78% 68%, rgba(56, 189, 248, 0.34), transparent 58%),
+    radial-gradient(ellipse at 50% 85%, rgba(167, 243, 208, 0.16), transparent 60%);
   filter: blur(44px);
-  animation: auroraDrift 14s ease-in-out infinite alternate;
+  animation: auroraDrift 12s ease-in-out infinite alternate;
   transition: background 1.2s var(--ease-cinematic), opacity 1.2s ease;
 }
 
 @keyframes auroraDrift {
   0% { transform: translate3d(-3%, -2%, 0) scale(1) rotate(0deg); }
-  100% { transform: translate3d(3%, 2.5%, 0) scale(1.1) rotate(3deg); }
+  100% { transform: translate3d(3.5%, 2.5%, 0) scale(1.12) rotate(4deg); }
 }
 
 .stage {
@@ -143,7 +144,7 @@ body {
 .ring {
   position: absolute;
   border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.15);
   transition: border-color 0.5s ease, box-shadow 0.5s ease;
 }
 
@@ -151,36 +152,36 @@ body {
   width: 100%;
   height: 100%;
   border-style: dashed;
-  animation: spinSlow 42s linear infinite;
+  animation: spinSlow 38s linear infinite;
 }
 
 .ring-mid {
   width: 78%;
   height: 78%;
-  border-color: rgba(153, 246, 228, 0.24);
-  animation: spinReverse 28s linear infinite;
+  border-color: rgba(153, 246, 228, 0.28);
+  animation: spinReverse 24s linear infinite;
 }
 
 .ring-inner {
   width: 56%;
   height: 56%;
-  border-color: rgba(56, 189, 248, 0.28);
-  animation: spinSlow 18s linear infinite;
+  border-color: rgba(56, 189, 248, 0.34);
+  animation: spinSlow 15s linear infinite;
 }
 
 .astrolabe-core {
-  width: 210px;
-  height: 210px;
+  width: 220px;
+  height: 220px;
   border-radius: 50%;
   background: radial-gradient(circle, var(--theme-glow) 0%, transparent 72%);
   filter: blur(18px);
-  animation: corePulse 3.6s ease-in-out infinite;
+  animation: corePulse 3.2s ease-in-out infinite;
 }
 
-.astrolabe-wrap.typing .ring-outer { animation-duration: 12s; border-color: rgba(255, 255, 255, 0.34); }
-.astrolabe-wrap.typing .ring-mid { animation-duration: 8s; border-color: var(--theme-primary); }
+.astrolabe-wrap.typing .ring-outer { animation-duration: 10s; border-color: rgba(255, 255, 255, 0.38); }
+.astrolabe-wrap.typing .ring-mid { animation-duration: 7s; border-color: var(--theme-primary); }
 .astrolabe-wrap.portal-burst {
-  transform: scale(2.5);
+  transform: scale(2.6);
   opacity: 0;
   transition: transform 1s var(--ease-cinematic), opacity 0.85s ease;
 }
@@ -188,8 +189,8 @@ body {
 @keyframes spinSlow { to { transform: rotate(360deg); } }
 @keyframes spinReverse { to { transform: rotate(-360deg); } }
 @keyframes corePulse {
-  0%, 100% { transform: scale(0.92); opacity: 0.6; }
-  50% { transform: scale(1.15); opacity: 1; }
+  0%, 100% { transform: scale(0.92); opacity: 0.65; }
+  50% { transform: scale(1.18); opacity: 1; }
 }
 
 .gate-card {
@@ -199,20 +200,20 @@ body {
   max-width: 440px;
   padding: 36px 28px;
   border-radius: 28px;
-  background: rgba(10, 17, 35, 0.56);
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(10, 17, 35, 0.58);
+  border: 1px solid rgba(255, 255, 255, 0.16);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
   box-shadow:
-    0 24px 60px rgba(0, 0, 0, 0.6),
-    inset 0 1px 0 rgba(255, 255, 255, 0.16);
+    0 24px 60px rgba(0, 0, 0, 0.62),
+    inset 0 1px 0 rgba(255, 255, 255, 0.18);
   text-align: center;
 }
 
 .gate-eyebrow {
   font-size: 0.7rem;
   letter-spacing: 0.28em;
-  color: rgba(226, 232, 240, 0.65);
+  color: rgba(226, 232, 240, 0.68);
   margin-bottom: 14px;
 }
 
@@ -231,14 +232,14 @@ body {
   gap: 8px;
   padding: 6px 6px 6px 18px;
   border-radius: 999px;
-  background: rgba(5, 9, 20, 0.76);
+  background: rgba(5, 9, 20, 0.78);
   border: 1px solid rgba(255, 255, 255, 0.18);
   transition: border-color 0.35s ease, box-shadow 0.35s ease;
 }
 
 .input-shell:focus-within {
   border-color: var(--theme-light);
-  box-shadow: 0 0 24px var(--theme-glow);
+  box-shadow: 0 0 26px var(--theme-glow);
 }
 
 .input-shell.shake {
@@ -308,13 +309,13 @@ body {
 
 .welcome-orb {
   position: absolute;
-  width: 320px;
-  height: 320px;
+  width: 340px;
+  height: 340px;
   border-radius: 50%;
   background: radial-gradient(circle, var(--theme-glow) 0%, transparent 70%);
   filter: blur(28px);
   pointer-events: none;
-  animation: corePulse 3.4s ease-in-out infinite;
+  animation: corePulse 3.2s ease-in-out infinite;
 }
 
 .welcome-sub {
@@ -322,7 +323,7 @@ body {
   letter-spacing: 0.26em;
   text-transform: uppercase;
   color: var(--theme-light);
-  opacity: 0.9;
+  opacity: 0.92;
   margin-bottom: 10px;
 }
 
@@ -342,7 +343,7 @@ body {
   max-width: 440px;
   font-size: 1rem;
   line-height: 1.65;
-  color: rgba(241, 245, 249, 0.9);
+  color: rgba(241, 245, 249, 0.92);
   margin-bottom: 28px;
 }
 
@@ -402,10 +403,10 @@ body {
   gap: 10px;
   padding: 16px 26px;
   border-radius: 999px;
-  background: rgba(6, 11, 25, 0.64);
-  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(6, 11, 25, 0.66);
+  border: 1px solid rgba(255, 255, 255, 0.18);
   backdrop-filter: blur(14px);
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.48);
   transition: opacity 0.55s ease, transform 0.55s ease;
 }
 
@@ -441,12 +442,71 @@ body {
 }
 
 /* =========================================================
-   TAHAP 3 & 4: PERI CAHAYA & BUKET BOTANICAL MEWAH
+   TAHAP 3 & 4: SANCTUARY BACKGROUND, PERI & BUKET MEWAH
    ========================================================= */
 #stage-garden {
   justify-content: space-between;
   padding: 18px 16px 22px;
   z-index: 15;
+}
+
+/* Latar Belakang Ruang Buket yang Lebih Kaya & Hidup */
+.garden-sanctuary-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.sanctuary-rays {
+  position: absolute;
+  width: 130%;
+  height: 130%;
+  background: conic-gradient(
+    from 0deg at 50% 48%,
+    transparent 0deg,
+    var(--theme-glow) 22deg,
+    transparent 48deg,
+    rgba(56, 189, 248, 0.18) 82deg,
+    transparent 118deg,
+    var(--theme-glow) 165deg,
+    transparent 205deg,
+    rgba(56, 189, 248, 0.2) 255deg,
+    transparent 305deg,
+    var(--theme-glow) 340deg,
+    transparent 360deg
+  );
+  filter: blur(28px);
+  opacity: 0.55;
+  animation: spinSlow 54s linear infinite;
+}
+
+.sanctuary-halo {
+  position: absolute;
+  width: min(440px, 86vw);
+  height: min(440px, 86vw);
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    var(--theme-glow) 0%,
+    rgba(56, 189, 248, 0.14) 48%,
+    transparent 74%
+  );
+  filter: blur(18px);
+  animation: corePulse 4.5s ease-in-out infinite;
+}
+
+.sanctuary-constellation-ring {
+  position: relative;
+  width: min(490px, 95vw);
+  height: min(490px, 95vw);
+  opacity: 0.85;
+  filter: drop-shadow(0 0 14px var(--theme-glow));
+  animation: spinSlow 68s linear infinite;
 }
 
 .fairy-dialog {
@@ -456,10 +516,10 @@ body {
   width: 100%;
   padding: 13px 20px;
   border-radius: 20px;
-  background: rgba(8, 15, 30, 0.68);
-  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(8, 15, 30, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.2);
   backdrop-filter: blur(16px);
-  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.48), 0 0 24px var(--theme-glow);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.5), 0 0 26px var(--theme-glow);
   text-align: center;
   opacity: 0;
   transform: translateY(-14px);
@@ -494,6 +554,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+  z-index: 3;
 }
 
 #garden-fx-canvas {
@@ -529,16 +590,16 @@ body {
 }
 
 .fairy-actor.resting {
-  left: calc(50% + 112px);
-  top: 9%;
-  opacity: 0.95;
+  left: calc(50% + 114px);
+  top: 8%;
+  opacity: 0.96;
   transform: scale(0.84);
 }
 
 @media (max-width: 480px) {
   .fairy-actor.resting {
     left: calc(50% + 76px);
-    top: 6%;
+    top: 5%;
     transform: scale(0.75);
   }
 }
@@ -555,20 +616,20 @@ body {
   width: 100%;
   height: 100%;
   overflow: visible;
-  filter: drop-shadow(0 0 14px var(--theme-glow));
+  filter: drop-shadow(0 0 16px var(--theme-glow));
   animation: fairyHover 3.2s ease-in-out infinite;
 }
 
 .wing-left-upper,
 .wing-left-lower {
   transform-origin: 106px 108px;
-  animation: wingFlapLeft 1.45s ease-in-out infinite;
+  animation: wingFlapLeft 1.4s ease-in-out infinite;
 }
 
 .wing-right-upper,
 .wing-right-lower {
   transform-origin: 114px 108px;
-  animation: wingFlapRight 1.45s ease-in-out infinite;
+  animation: wingFlapRight 1.4s ease-in-out infinite;
 }
 
 @keyframes fairyHover {
@@ -577,19 +638,19 @@ body {
 }
 
 @keyframes wingFlapLeft {
-  0%, 100% { transform: rotate(-4deg) scaleX(1); }
-  50% { transform: rotate(8deg) scaleX(0.78); }
+  0%, 100% { transform: rotate(-5deg) scaleX(1); }
+  50% { transform: rotate(9deg) scaleX(0.75); }
 }
 
 @keyframes wingFlapRight {
-  0%, 100% { transform: rotate(4deg) scaleX(1); }
-  50% { transform: rotate(-8deg) scaleX(0.78); }
+  0%, 100% { transform: rotate(5deg) scaleX(1); }
+  50% { transform: rotate(-9deg) scaleX(0.75); }
 }
 
 .bouquet-container {
   position: relative;
-  width: min(400px, 88vw);
-  height: min(475px, 65vh);
+  width: min(410px, 90vw);
+  height: min(485px, 66vh);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -607,13 +668,13 @@ body {
 
 .bouquet-backglow {
   position: absolute;
-  width: 86%;
-  height: 78%;
+  width: 90%;
+  height: 82%;
   border-radius: 50%;
   background: radial-gradient(circle, var(--theme-glow) 0%, transparent 72%);
-  filter: blur(30px);
+  filter: blur(32px);
   z-index: 0;
-  animation: corePulse 4.6s ease-in-out infinite;
+  animation: corePulse 4.2s ease-in-out infinite;
 }
 
 .bouquet-svg {
@@ -622,30 +683,29 @@ body {
   width: 100%;
   height: 100%;
   overflow: visible;
-  filter: drop-shadow(0 24px 40px rgba(0, 0, 0, 0.7));
-  animation: bouquetBreathe 6s ease-in-out infinite;
+  filter: drop-shadow(0 24px 44px rgba(0, 0, 0, 0.75)) drop-shadow(0 0 22px var(--theme-glow));
+  animation: bouquetBreathe 5.8s ease-in-out infinite;
 }
 
 @keyframes bouquetBreathe {
-  0%, 100% { transform: translateY(0) rotate(-0.6deg); }
-  50% { transform: translateY(-6px) rotate(0.8deg); }
+  0%, 100% { transform: translateY(0) rotate(-0.7deg); }
+  50% { transform: translateY(-7px) rotate(0.85deg); }
 }
 
 .foliage-sway {
   transform-origin: 230px 330px;
-  animation: foliageGentle 5s ease-in-out infinite alternate;
+  animation: foliageGentle 4.8s ease-in-out infinite alternate;
 }
 
 @keyframes foliageGentle {
-  0% { transform: rotate(-1.6deg); }
-  100% { transform: rotate(1.6deg); }
+  0% { transform: rotate(-1.8deg); }
+  100% { transform: rotate(1.8deg); }
 }
 
-/* Animasi mekar tiap kuntum bunga saat buket muncul */
 .flower-node {
   cursor: pointer;
   opacity: 0;
-  transition: opacity 0.8s var(--ease-cinematic), filter 0.35s ease;
+  transition: opacity 0.85s var(--ease-cinematic), filter 0.35s ease;
 }
 
 .bouquet-container.bloomed .flower-node {
@@ -653,11 +713,11 @@ body {
 }
 
 .flower-node:hover .flower-inner-scale {
-  transform: scale(1.1);
+  transform: scale(1.12);
 }
 
 .flower-node:hover {
-  filter: drop-shadow(0 0 14px var(--theme-light));
+  filter: drop-shadow(0 0 16px var(--theme-light));
 }
 
 .flower-inner-scale {
@@ -670,7 +730,7 @@ body {
 
 @keyframes bloomPulse {
   0% { transform: scale(1); }
-  45% { transform: scale(1.2); }
+  45% { transform: scale(1.22); }
   100% { transform: scale(1); }
 }
 
@@ -680,13 +740,13 @@ body {
   left: 50%;
   transform: translateX(-50%) translateY(12px);
   z-index: 8;
-  width: min(335px, 88vw);
+  width: min(340px, 88vw);
   padding: 12px 16px;
   border-radius: 16px;
-  background: rgba(7, 14, 29, 0.88);
-  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: rgba(7, 14, 29, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.25);
   backdrop-filter: blur(16px);
-  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.55), 0 0 22px var(--theme-glow);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.55), 0 0 24px var(--theme-glow);
   text-align: center;
   opacity: 0;
   pointer-events: none;
@@ -732,7 +792,7 @@ body {
 
 .garden-hint {
   font-size: 0.78rem;
-  color: rgba(203, 213, 225, 0.8);
+  color: rgba(203, 213, 225, 0.82);
 }
 
 .cosmic-letter-btn {
@@ -741,14 +801,14 @@ body {
   gap: 10px;
   padding: 13px 26px;
   border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.3);
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.06));
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.18), rgba(255, 255, 255, 0.06));
   color: #ffffff;
   font-family: var(--font-sans);
   font-size: 0.92rem;
   font-weight: 500;
   backdrop-filter: blur(14px);
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.48), 0 0 26px var(--theme-glow);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 0 28px var(--theme-glow);
   cursor: pointer;
   transition: transform 0.3s var(--ease-cinematic), box-shadow 0.3s ease, border-color 0.3s ease;
 }
@@ -756,7 +816,7 @@ body {
 .cosmic-letter-btn:hover {
   transform: translateY(-2px) scale(1.02);
   border-color: var(--theme-light);
-  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.58), 0 0 34px var(--theme-glow);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.6), 0 0 36px var(--theme-glow);
 }
 
 .btn-star {
